@@ -1,0 +1,10 @@
+PROJECT_NAME           = "Matrix Calculator"
+PROJECT_BRIEF          = "Лабораторная работа 3: калькулятор матриц на C++17"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+HAVE_DOT               = YES

@@ -1,0 +1,7 @@
+build/
+docs/html/
+docs/latex/
+*.o
+*.obj
+*.exe
+.DS_Store
